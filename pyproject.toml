@@ -1,0 +1,14 @@
+[project]
+name = "webcam-controller"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "comtypes>=1.4.16",
+    "dotenv>=0.9.9",
+    "mediapipe>=0.10.33",
+    "opencv-python>=4.13.0.92",
+    "pyautogui>=0.9.54",
+    "pycaw>=20251023",
+    "pynput>=1.8.1",
+]
